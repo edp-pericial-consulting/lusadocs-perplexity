@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lusadocs",
+  "version": "0.1.0-preview.3",
+  "description": "Consulta expedientes y prepara cambios. Vincula tu cuenta de LusaDocs y confirma cada cambio en LusaDocs. Versión preliminar, pendiente de activación en producción.",
+  "author": {
+    "name": "LusaDocs"
+  },
+  "homepage": "https://app.espydetectives.com",
+  "repository": "https://github.com/edp-pericial-consulting/lusadocs-perplexity"
+}
