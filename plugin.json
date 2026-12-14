@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lusadocs",
-  "version": "0.1.0-preview.3",
-  "description": "Consulta expedientes y prepara cambios. Vincula tu cuenta de LusaDocs y confirma cada cambio en LusaDocs. Versión preliminar, pendiente de activación en producción.",
+  "version": "0.1.0-preview.4",
+  "description": "Activa la skill de LusaDocs y vincula tu cuenta con el conector MCP. Si ya tienes el conector, reutilízalo. Revisa y confirma los cambios en LusaDocs.",
   "author": {
     "name": "LusaDocs"
   },
