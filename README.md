@@ -22,13 +22,16 @@ En Perplexity Computer abre Plugins y busca LusaDocs. Comprueba si ya tienes la 
    https://app.espydetectives.com/api/lusagpt/mcp
    ```
 
-4. **Activa la skill**. Si el conector ya está vinculado, úsalo tal cual. Si aparece **Conectar**, púlsalo y autoriza el espacio correcto en LusaDocs. Revisa la cuenta, el despacho y los permisos antes de confirmar.
+4. **Activa la skill**. Si el conector ya está vinculado, úsalo tal cual. Si aparece **Conectar**, púlsalo y revisa en LusaDocs la cuenta, los espacios incluidos y los permisos antes de confirmar. Si solo quieres autorizar un despacho y la pantalla indica que la conexión abarca todos los actuales y futuros, cancela aunque hoy solo tengas uno.
 
 ## Comprobar la conexión
 
-En LusaDocs, abre **Ajustes de la cuenta → Herramientas → LusaGPT** y pulsa **Actualizar**. Comprueba que Perplexity aparece entre las autorizaciones del espacio elegido.
+En LusaDocs, abre **Ajustes de la cuenta → Herramientas → LusaGPT** y pulsa **Actualizar**. Busca Perplexity en **Autorizaciones** y comprueba el alcance de la conexión.
 
-En una conversación nueva de Perplexity Computer, selecciona LusaDocs y pregunta «¿Qué espacio de LusaDocs tengo conectado?». Si el conector ya existe y falta autorización, vuelve a su ficha y pulsa **Conectar**. No crees otro.
+- **Solo este espacio** limita el acceso a ese despacho o espacio profesional. Las conexiones anteriores conservan su alcance.
+- Con **Todos los despachos de tu cuenta**, la conexión abarca tus despachos y espacios profesionales actuales y los que se añadan después. Se aplican tus permisos en cada uno. Si pierdes acceso a un despacho, también dejas de tenerlo en Perplexity.
+
+En una conversación nueva de Perplexity Computer, selecciona LusaDocs y pregunta «¿A qué espacios de LusaDocs tengo acceso con esta conexión?». Si tienes varios, indica el despacho de destino y compruébalo antes de cada operación. Si falta autorización, vuelve a la ficha del conector existente y pulsa **Conectar**. No crees otro.
 
 ## Actualizar sin duplicar
 
